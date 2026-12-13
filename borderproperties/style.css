@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width:100%;
+    height: 100vh;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+.flex-row{
+ display: flex;
+ align-items: center;
+ 
+}
+.containor-1{
+    width:40%;
+    margin:auto;
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    border: 0.5px solid black;
+    border-radius: 10px;
+    gap: 30px;
+    align-items: center;
+}
+.containor-2{
+    width:40%;
+    
+    margin:auto;
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    border: 0.5px solid black;
+    border-radius: 10px;
+    gap: 30px;
+    align-items: center;
+}
+.containor .heading{
+    width: 100%;
+    height: 20%;
+}
+
+.heading h1{
+    padding: 15px;
+    color: green;
+    text-transform: capitalize;
+    font-size: 40px;
+    font-weight: 400;
+    word-spacing: 10px;
+    text-align: center;
+
+}
+
+.para{
+     width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.para p{
+    max-width: 90%;
+    font-size: 20px;
+    line-height: 40px;
+    word-spacing: 7px;
+    text-indent: 50px;
+    letter-spacing: 5px;
+    font-weight: 500;
+    justify-content: center;
+
+}
+.para p span a{
+    color:blue;
+    word-spacing: 2px;
+    letter-spacing: 5px;
+    transition: 1s ease;
+    text-decoration: none;
+}
+.para p span a:hover{
+    color: red;
+    
+}
+
+

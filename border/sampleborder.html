@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/b3064c7244.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    .engine {
+        display: flex;
+        width: 100%;
+        gap: 20px;
+       
+
+    }
+    body{
+        background-image: url(/images/flat-lay-beautiful-autumn-leaves-with-copy-space.jpg);
+        background-attachment: fixed;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        
+    }
+
+    .containor-1 {
+        width: 200px;
+        height: 200px;
+        border: 5px solid black;
+    }
+
+    .containor-2 {
+        width: 200px;
+        height: 200px;
+        border: 5px dotted black;
+    }
+
+    .containor-3 {
+        width: 200px;
+        height: 200px;
+        border: 5px double black;
+    }
+
+    .containor-4 {
+        width: 200px;
+        height: 200px;
+        border: 5px dashed black;
+    }
+
+    .icon {
+        display: flex;
+        margin: 40px;
+        width: 300px;
+        height: 50px;
+        background-color: rgb(20, 161, 217);
+        border-radius: 20px;
+        justify-content: space-around;
+        align-items: center;
+        
+    }
+
+    .icon i {
+        font-size: 35px;
+        color: black;
+
+    }
+
+    .icon i:hover {
+        color: white;
+    }
+    .box-containor{
+        display: flex;
+        align-items:center ;
+        justify-content:space-around ;
+        height: 200px;
+        width: 80%;
+        margin: auto;
+        /* border: 2px solid black; */
+        
+    }
+    .box-containor .box{
+        width: 15%;
+        height: 100%;
+        /* border: 2px solid black; */
+        background-image: url(/thunderstorm-countryside.jpg);
+        background-position: center;
+        background-size: cover;
+        
+        transition: ease-out 0.1s;
+       
+    }
+    /* .box:hover
+    {
+        background-color: blueviolet;
+    } */
+    .box:hover
+    {
+        background-image: url(/images/fire-accident-residential-building_1293869-808.jpg);
+        background-position: center;
+        background-size: cover;
+        border-radius: 20px;
+        transition: ease-in 0.2s;
+    }
+    .box:active
+    {
+        background-image: url(/images/view-old-tree-lake-with-snow-covered-mountains-cloudy-day.jpg);
+    }
+
+    
+</style>
+
+<body>
+    <div class="engine">
+        <div class="containor-1"></div>
+        <div class="containor-2"></div>
+        <div class="containor-3"></div>
+        <div class="containor-4"></div>
+    </div>
+    <div class="icon">
+        <a href="/images/fire-accident-residential-building_1293869-808.jpg"><i class="fa-solid fa-user"></i></a>
+        <i class="fa-brands fa-square-instagram"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-brands fa-github"></i>
+    </div>
+    <!-- pseudo class -->
+    <div class="box-containor">
+        
+
+        <div class="box"> <a href="/images/view-old-tree-lake-with-snow-covered-mountains-cloudy-day.jpg"></a></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+
+        
+    </div>
+
+</body>
+
+</html>

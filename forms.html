@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Forms</title>
+</head>
+<style>
+    
+
+
+    .container
+    {
+      text-align: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      word-spacing: 5px;
+      height: 600px;
+      width: 700px;
+      margin: 250px;
+      border: 1px solid black;
+      
+
+
+    }
+    .container h1
+    {
+        font-size: 30px;
+        text-transform: capitalize;
+        text-decoration:underline;
+        color: purple;
+
+    }
+    .container form
+    {
+        
+    }
+</style>
+
+<body>
+    
+    <div class="container">
+    
+    <h1>registration form</h1>
+
+    <form action="#">
+        
+    <label for="Username">Username</label>
+    <input type="text" placeholder="Username" required><br><br>
+    <label for="Password">Password</label>
+    <input type="password" placeholder="Password" required><br><br>
+    <label for="E-Mail">E-Mail</label>
+    <input type="email" placeholder="E-Mail Address" required><br><br>
+    <label for="DOB">DOB</label>
+    <input type="date" required><br><br>
+    
+    
+    <label for="Phone">Phone</label>
+    <input type="number" placeholder="Phone Number" maxlength="10" required><br><br>
+    <label for="city">city</label>
+    <input type="text" placeholder="City" required><br><br>
+    <label for="State">State</label>
+    <input type="text" placeholder="State" required><br><br>
+    
+    <label for="Gender">Gender</label>
+    <input type="radio" name="Gender" value="Male" id="Male">
+    <label for="Male">Male</label>
+    <input type="radio" name="Gender" value="Female" id="Female">
+    <label for="Female">Female</label><br><br>
+    
+    <label for="language">Language</label>
+    <input type="checkbox" name="language" id="language">
+    <label for="Tamil">Tamil</label>
+    <input type="checkbox" name="language" id="language">
+    <label for="Tamil">English</label>
+    <input type="checkbox" name="language" id="language">
+    <label for="Tamil">Hindi</label>
+    <input type="checkbox" name="language" id="language">
+    <label for="Tamil">Malayalam</label>
+    <input type="checkbox" name="language" id="language">
+    <label for="Tamil">Kanada</label><br><br>
+    
+    <label for="Course">Course</label>
+    <select name="Course" id="Course">
+        <option value="">--Select Course--</option>
+        <option value="Java fullstack">Java fullstack</option>
+        <option value="python fullstack">python fullstack</option>
+        <option value="Mern Stack">Mern Stack</option>
+        <option value="UI/UX Design">UI/UX Design</option>
+    </select><br><br>
+    
+    <button type="reset">Reset</button>
+    <button type="submit">Submit</button>
+    
+
+    
+
+
+    </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/b3064c7244.js" crossorigin="anonymous"></script>
+</head>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 80%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+   
+    align-items: center;
+    gap: 20px;
+  
+    
+}
+.container .box{
+   width: 27%;
+    height: 350px;
+    border: 1px solid black;
+   border-radius: 10px;
+}
+
+.container #box-1{
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#box-1:hover{
+    background-color: skyblue;
+}
+
+#box-1 .img-container-1{
+    width: 100%;
+    height: 80px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.img-container-1 i{
+    font-size: 50px;
+    padding-top: 15px;
+}
+#box-1 .text-header-container-1{
+    width: 100%;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    /* background-color: blue; */
+}
+.text-header-container-1 h1 b{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    font-weight:1000;
+}
+#box-1 .paragraph-container-1{
+    width: 100%;
+    height:130px ;
+  
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    max-width: 80%;
+}
+.paragraph-container-1 p{
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+#box-1 .btn-container-1{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+
+}
+.btn-container-1 h2{
+    color: white;
+    border: 2px solid black;
+    background-color: black;
+    width: 80%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 30px;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight:lighter; 
+
+}
+
+/* BOX-2 */
+.container #box-2
+{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    background-color: #C13584
+;
+}
+#box-2 .img-container-2
+{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: blueviolet; */
+}
+.img-container-2 i{
+    font-size: 50px;
+    padding-top: 10px;
+
+}
+#box-1 .text-header-container-2{
+    width: 100%;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    /* background-color: blue; */
+}
+.text-header-container-2 h1 b{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    font-weight:1000;
+}
+
+#box-2 .paragraph-container-2{
+    width: 100%;
+    height:130px ;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    max-width: 80%;
+}
+.paragraph-container p{
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+#box-2 .btn-container-2
+{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: pink; */
+    padding-bottom: 20px;
+}
+.btn-container-2 h2{
+    color: #C13584;
+    border: 2px solid black;
+    background-color:white;
+    width: 80%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 30px;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight:lighter; 
+
+}
+/* BOX-3 */
+.container #box-3
+{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    /* background-color: #C13584;*/
+
+}
+#box-3:hover{
+    background-color: pink;
+}
+
+#box-3 .img-container-3
+{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: blueviolet; */
+}
+.img-container-3
+{
+    font-size: 50px;
+    padding-top: 10px;
+}
+#box-3 .text-header-container-3
+{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: blue; */
+}
+.text-header-container-3 h1 b
+{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    font-weight:1000;
+}
+#box-3 .paragraph-container-3
+{
+    width: 100%;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    max-width: 80%;
+    /* background-color: blueviolet; */
+    
+}
+.paragraph-container-3
+{
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#box-3 .btn-container-3
+{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: pink; */
+}
+.btn-container-3 h2{
+    color: white;
+    border: 2px solid black;
+    background-color:black;
+    width: 80%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 30px;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight:lighter; 
+
+}
+
+
+</style>
+<body>
+   <div class="container">
+    <div class="box" id="box-1">
+       <div class="img-container-1">
+        <i class="fa-brands fa-twitter"></i>
+       </div>
+       <div class="text-header-container-1">
+        <h1><b>Twitter</b></h1>
+       </div>
+       <div class="paragraph-container-1">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Alias minima architecto at cumque omnis reprehenderit iusto culpa sapiente amet minus!</p>
+       </div>
+       <div class="btn-container-1">
+        <h2>read more</h2>
+       </div>
+    </div>
+
+
+    <div class="box" id="box-2">
+         <div class="img-container-2">
+        <i class="fa-brands fa-instagram"></i>
+       </div>
+       <div class="text-header-container-2">
+        <h1><b>Instagram</b></h1>
+       </div>
+       <div class="paragraph-container-2">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Alias minima architecto at cumque omnis reprehenderit iusto culpa sapiente amet minus!</p>
+       </div>
+       <div class="btn-container-2">
+        <h2>read more</h2>
+       </div>
+    </div>
+
+    <div class="box" id="box-3">
+
+       <div class="img-container-3">
+           <i class="fa-brands fa-youtube"></i>
+       </div>
+       <div class="text-header-container-3">
+        <h1><b>youtube</b></h1>
+       </div>
+       <div class="paragraph-container-3">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Alias minima architecto at cumque omnis reprehenderit iusto culpa sapiente amet minus!</p>
+       </div>
+       <div class="btn-container-3">
+        <h2>read more</h2>
+       </div>
+    </div>
+   </div>
+</body>
+</html>

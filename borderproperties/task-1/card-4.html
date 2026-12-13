@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://kit.fontawesome.com/b3064c7244.js" crossorigin="anonymous"></script>
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        height: 100vh;
+        background: darkslategray;
+        padding: 15px;
+    }
+
+    /* HEADER */
+    .page-header {
+        width: 100%;
+        height: 80px;
+        /* background-color: aqua; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+
+    .page-header h1 {
+        font-size: 85px;
+        text-transform: uppercase;
+        color: white;
+        word-spacing: 30px;
+        letter-spacing: 5px;
+    }
+    /* FOOTER */
+    .footer {
+        width: 100%;
+        height: 40px;
+        /* background-color: aqua; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer h1 i{
+        font-size: 30px;
+        align-items: center;
+
+    }
+    .footer h1{
+        text-transform: uppercase;
+        color: white;
+        word-spacing: 17px;
+    }
+
+    /* BOX CONTAINER */
+    .container {
+        width: 80%;
+        height: 330px;
+        margin: 60px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;  
+        gap: 30px;
+    }
+
+
+    .box {
+        width: 35%;
+        height: 390px;
+        border: 1px solid black;
+        background-color: blueviolet;
+        border-radius: 10px;
+        
+    }
+
+    /* this is for the increase the size of the box-2 */
+    .container #box-2 {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 35%;
+        height: 425px;
+        border: 1px solid black;
+        border-radius: 10px;
+    }
+
+    /* box-1 , box-3 */
+    .container #box-1,#box-3{
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #20202e;
+        
+    }
+
+    #box-1 .img-container-1 {
+        width: 100%;
+        height: 240px;
+        background-image:
+            linear-gradient(to bottom,
+                rgba(111, 16, 244, 0.587), rgba(166, 94, 247, 0.532)),
+            url("image-4.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        /* SLANTING SHAPE */
+        clip-path: polygon(0 0,
+                100% 0,
+                100% 90%,
+                0 100%);
+        /* Top-left corner of the element */
+        /* Top-right corner */
+        /* Right side, slightly above the bottom
+     (creates the slant instead of going fully down) */
+        /* Bottom-left corner */
+    }
+
+    #box-1 .text-header-container-1 ,#box-3 .text-header-container-3 {
+        width: 100%;
+        height: 50px;
+        justify-content: left;
+        align-items: center;
+        display: flex;
+        background-color: #20202e;
+        max-width: 90%;
+
+    }
+
+    .text-header-container-1 h1, .text-header-container-3 h1 {
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+        text-transform: capitalize;
+        font-weight: 500;
+        color: white;
+
+    }
+
+    #box-1 .paragraph-container-1,  #box-3 .paragraph-container-3{
+        width: 100%;
+        height: 100px;
+        display: flex;
+        align-items: center;
+        text-align: justify;
+
+        background-color: #20202e;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        color: white;
+        max-width: 90%;
+        padding-bottom: 10px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-transform: initial;
+        font-size: 14px;
+        font-weight: 100;
+    }
+
+    /* box-2 */
+    .container #box-2 {
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #20202e;
+    }
+
+    #box-2 .img-container-2 {
+        width: 100%;
+        height: 270px;
+        background-image:
+            linear-gradient(to bottom,
+                rgba(36, 219, 207, 0.573), rgba(120, 236, 236, 0.4)),
+            url("image-5.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        /* SLANTING SHAPE */
+        clip-path: polygon(0 0,
+                100% 0,
+                100% 90%,
+                0 100%);
+        /* Top-left corner of the element */
+        /* Top-right corner */
+        /* Right side, slightly above the bottom
+     (creates the slant instead of going fully down) */
+        /* Bottom-left corner */
+    }
+
+    #box-2 .text-header-container-2 {
+        width: 100%;
+        height: 50px;
+        justify-content: left;
+        align-items: center;
+        display: flex;
+        background-color: #20202e;
+        max-width: 90%;
+        padding-top: 15px;
+
+    }
+
+    .text-header-container-2 h1 {
+        font-size: 33px;
+        font-family: 'Times New Roman', Times, serif;
+        text-transform: capitalize;
+        font-weight: 500;
+        color: white;
+
+
+    }
+
+    #box-2 .paragraph-container-2 {
+        width: 100%;
+        height: 140px;
+        display: flex;
+        align-items: center;
+        text-align: justify;
+
+        background-color: #20202e;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        color: white;
+        max-width: 90%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-transform: initial;
+        font-size: 15px;
+        font-weight: 100;
+    }
+
+    /* box-3 */
+        #box-3 .img-container-3 {
+        width: 100%;
+        height: 240px;
+        background-image:
+            linear-gradient(to bottom,
+                rgba(29, 58, 116, 0.6), rgba(85, 131, 247, 0.621)),
+            url("image-6.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        /* SLANTING SHAPE */
+        clip-path: polygon(0 0,
+                100% 0,
+                100% 90%,
+                0 100%);
+        /* Top-left corner of the element */
+        /* Top-right corner */
+        /* Right side, slightly above the bottom
+     (creates the slant instead of going fully down) */
+        /* Bottom-left corner */
+    }
+</style>
+
+<body>
+
+
+    <div class="page-header">
+        <h1>RESPONSIVE CARDS</h1>
+    </div>
+
+
+    <div class="container">
+        <div class="box" id="box-1">
+            <div class="img-container-1">
+                <!-- <img src="/thunderstorm-countryside.jpg" alt="image"> -->
+            </div>
+            <div class="text-header-container-1">
+                <h1>london</h1>
+            </div>
+            <div class="paragraph-container-1">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla cumque minima impedit quos,
+                    sapiente cum reprehenderit natus corporis officia repudiandae?</p>
+            </div>
+
+        </div>
+        <div class="box" id="box-2">
+            <div class="img-container-2">
+                <!-- <img src="/thunderstorm-countryside.jpg" alt="image"> -->
+            </div>
+            <div class="text-header-container-2">
+                <h1>new york</h1>
+            </div>
+            <div class="paragraph-container-2">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla cumque minima impedit quos,
+                    sapiente cum reprehenderit natus corporis officia repudiandae?</p>
+            </div>
+        </div>
+        <div class="box" id="box-3">
+            <div class="img-container-3">
+                <!-- <img src="/thunderstorm-countryside.jpg" alt="image"> -->
+            </div>
+            <div class="text-header-container-3">
+                <h1>singapore</h1>
+            </div>
+            <div class="paragraph-container-3">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla cumque minima impedit quos,
+                    sapiente cum reprehenderit natus corporis officia repudiandae?</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <h1>
+            <i class="fa-solid fa-caret-right"></i>
+            using css grid 
+            <i class="fa-solid fa-caret-left"></i>
+        </h1>
+    </div>
+</body>
+
+</html>

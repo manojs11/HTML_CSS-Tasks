@@ -1,0 +1,43 @@
+
+/* universal selectors */
+*{
+    margin:0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+
+/* External CSS */
+
+/* this is for element selector */
+h1
+{
+   background-color:cadetblue;
+}
+
+/* how to call id selector we using #symbol */
+#demo-1
+{
+    background-color: coral;
+}
+
+/* how to call class selector we using .symbol */
+.demo-h1
+{
+    text-align: left;
+    background-color:rgb(185, 243, 25);
+}
+
+/* Grouping selectors */
+h2,p
+{
+    text-align: center;
+    color: yellow;
+    background-color: rgb(51, 177, 235);
+    
+}
+h3
+{
+    text-align: right;
+}

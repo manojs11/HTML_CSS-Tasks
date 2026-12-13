@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/b3064c7244.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+
+
+    body {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        width: 80%;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+
+    }
+
+    .container .box {
+        width: 27%;
+        height: 420px;
+        border: 1px solid black;
+        border-radius: 10px;
+    }
+
+    .container #box-1 {
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #box-1 .img-container-1 {
+        width: 100%;
+        height: 230px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to bottom, rgb(6, 168, 255), rgb(38, 133, 171), white);
+        border-radius: 10px;
+    }
+
+    .img-container-1 img {
+        border-radius: 100px;
+
+    }
+
+    #box-1 .text-header-container-1 {
+        width: 100%;
+        height: 50px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        /* background-color: blue; */
+    }
+
+    .text-header-container-1 h1 {
+        font-size: 35px;
+        font-family: 'Times New Roman', Times, serif;
+        text-transform: capitalize;
+        font-weight: 1000;
+        color: rgb(80, 78, 78);
+
+    }
+
+    #box-1 .jobrole-container-1 {
+        width: 100%;
+        height: 50px;
+
+        display: flex;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+        /* background-color: brown; */
+    }
+
+    .jobrole-container-1 {
+        font-size: 17px;
+        font-family: 'Times New Roman', Times, serif;
+        text-transform: capitalize;
+        text-align: center;
+        justify-content: center;
+        color: rgb(11, 172, 235);
+        font-weight: 50;
+    }
+
+    #box-1 .socialmedia-container-1 {
+        width: 100%;
+        height: 90px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* background-color:pink; */
+        gap: 15px;
+    }
+
+    .socialmedia-container-1 i {
+        font-size: 30px;
+        background-color: white;
+        border: 1px solid black;
+        border-radius: 100px;
+        display: flex;
+        width: 16%;
+        height: 45px;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .socialmedia-container-1 i:hover {
+        background-color: rgb(109, 193, 238);
+        color: white;
+    }
+
+
+    /* box-2 */
+
+    .container #box-2 {
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #box-2 .img-container-2 {
+        width: 100%;
+        height: 230px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to bottom, #009688, #009688, #ffffff);
+        border-radius: 10px;
+    }
+
+    .img-container-2 img {
+        border-radius: 100px;
+
+    }
+
+    #box-2 .text-header-container-2 {
+        width: 100%;
+        height: 50px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        /* background-color: blue; */
+    }
+
+    .text-header-container-2 h1 {
+        font-size: 35px;
+        font-family: 'Times New Roman', Times, serif;
+        text-transform: capitalize;
+        font-weight: 1000;
+        color: rgb(80, 78, 78);
+
+    }
+
+    #box-2 .jobrole-container-2 {
+        width: 100%;
+        height: 50px;
+
+        display: flex;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+        /* background-color: brown; */
+    }
+
+    .jobrole-container-2 {
+        font-size: 17px;
+        font-family: 'Times New Roman', Times, serif;
+        text-transform: capitalize;
+        text-align: center;
+        justify-content: center;
+        color: rgb(11, 172, 235);
+        font-weight: 50;
+    }
+
+    #box-2 .socialmedia-container-2 {
+        width: 100%;
+        height: 90px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* background-color:pink; */
+        gap: 15px;
+    }
+
+    .socialmedia-container-2 i {
+        font-size: 30px;
+        background-color: white;
+        border: 1px solid black;
+        border-radius: 100px;
+        display: flex;
+        width: 16%;
+        height: 45px;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .socialmedia-container-2 i:hover {
+        background-color: #47cec1;
+        color: white;
+    }
+
+    /* box-3 */
+
+    .container #box-3 {
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #box-3 .img-container-3 {
+        width: 100%;
+        height: 230px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to bottom, #8e2de2, #8e2de2, #ffffff);
+        border-radius: 10px;
+    }
+
+    .img-container-3 img {
+        border-radius: 100px;
+
+    }
+
+    #box-3 .text-header-container-3 {
+        width: 100%;
+        height: 50px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        /* background-color: blue; */
+    }
+
+    .text-header-container-3 h1 {
+        font-size: 35px;
+        font-family: 'Times New Roman', Times, serif;
+        text-transform: capitalize;
+        font-weight: 1000;
+        color: rgb(80, 78, 78);
+
+    }
+
+    #box-3 .jobrole-container-3 {
+        width: 100%;
+        height: 50px;
+
+        display: flex;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+        /* background-color: brown; */
+    }
+
+    .jobrole-container-3 {
+        font-size: 17px;
+        font-family: 'Times New Roman', Times, serif;
+        text-transform: capitalize;
+        text-align: center;
+        justify-content: center;
+        color: rgb(11, 172, 235);
+        font-weight: 50;
+    }
+
+    #box-3 .socialmedia-container-3 {
+        width: 100%;
+        height: 90px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* background-color:pink; */
+        gap: 15px;
+    }
+
+    .socialmedia-container-3 i {
+        font-size: 30px;
+        background-color: white;
+        border: 1px solid black;
+        border-radius: 100px;
+        display: flex;
+        width: 16%;
+        height: 45px;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .socialmedia-container-3 i:hover {
+        background-color: #b173e8;
+        color: white;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="box" id="box-1">
+            <div class="img-container-1">
+                <img src="image.png" alt="id-card-photo">
+            </div>
+            <div class="text-header-container-1">
+                <h1>manoj</h1>
+            </div>
+            <div class="jobrole-container-1">
+                <h3>Frontend developer</h3>
+            </div>
+            <div class="socialmedia-container-1">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+        </div>
+
+        <div class="box" id="box-2">
+            <div class="img-container-2">
+                <img src="image.png" alt="id-card-photo">
+            </div>
+            <div class="text-header-container-2">
+                <h1>manoj</h1>
+            </div>
+            <div class="jobrole-container-2">
+                <h3>Backend developer</h3>
+            </div>
+            <div class="socialmedia-container-2">
+                <i class="fa-brands fa-facebook" id="facebook"></i>
+                <i class="fa-brands fa-twitter" id="twitter"></i>
+                <i class="fa-brands fa-linkedin" id="linkedin"></i>
+                <i class="fa-brands fa-instagram" id="instagram"></i>
+            </div>
+        </div>
+
+        <div class="box" id="box-3">
+            <div class="img-container-3">
+                <img src="image.png" alt="id-card-photo">
+            </div>
+            <div class="text-header-container-3">
+                <h1>manoj</h1>
+            </div>
+            <div class="jobrole-container-3">
+                <h3>UI/UX Designer</h3>
+            </div>
+            <div class="socialmedia-container-3">
+                <i class="fa-brands fa-facebook" id="facebook"></i>
+                <i class="fa-brands fa-twitter" id="twitter"></i>
+                <i class="fa-brands fa-linkedin" id="linkedin"></i>
+                <i class="fa-brands fa-instagram" id="instagram"></i>
+            </div>
+        </div>
+
+</body>
+
+</html>

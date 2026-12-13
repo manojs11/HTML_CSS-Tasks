@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+body {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color:rgb(234, 234, 234);
+        flex-wrap: wrap;
+    }
+    /* header */
+
+.header
+{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    background-color: aquamarine;
+    align-items: center;
+    gap: 20px;
+    
+}
+.header .logo{
+    height: 50px;
+    width:100px;
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    /* margin-left: 20px; */
+}
+
+.logo img{
+    height: 100%;
+    width: 100%;
+}
+.header .search-bar{
+    height: 40px;
+    width:400px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    /* margin-left: 20px; */
+}
+
+/* nav-bar */
+.nav-bar{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    background-color: aqua;
+}
+
+/* offer-zone */
+
+.offer-zone{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    background-color: yellow;
+}
+/* top deals */
+
+.flipkart{
+    height: 300px;
+    width: 90%;
+    background-color: rgb(234, 234, 234);
+    /* border: 2px black solid; */
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    gap: 20px;
+    
+}
+.container{
+    height:260px;
+    width: 80%;
+    background-color: white;
+    border: 2px black solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:10px;
+    
+}
+.ad{
+    height:275px;
+    width: 15%;
+    background-color: aqua;
+    border: 2px black solid;
+    display: flex;
+    flex-direction: column;
+}
+
+.box-title{
+    height: 30px;
+    width: 100%;
+    /* background-color: rgb(249, 141, 9); */
+    display: flex;
+    flex-direction: column;
+    
+}
+.box-title h1{
+    text-transform: capitalize;
+    font-size: 20px;
+    margin:5px;
+    font-weight: 500;
+}
+.box{
+    height: 190px;
+    width: 95%;
+    /* background-color: bisque; */
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    
+   
+}
+
+.box-1{
+    height: 180px;
+    width:200px;
+    /* background-color: blueviolet; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.box-2{
+    height: 180px;
+    width:200px;
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-3{
+    height: 180px;
+    width:200px;
+    /* background-color: yellow; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-4{
+    height: 180px;
+    width:200px;
+    /* background-color: orange; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-5{
+    height: 180px;
+    width:200px;
+    /* background-color: pink; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-6{
+    height: 180px;
+    width:200px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-1 img, .box-2 img, .box-3 img, .box-4 img, .box-5 img, .box-6 img {
+    height: 100px;
+    width: 100px;
+}
+
+.box-1 h2, .box-2 h2, .box-3 h2, .box-4 h2, .box-5 h2, .box-6 h2 {
+    padding-top: 10px;
+    font-size: 13px;
+    font-weight: 100;
+    text-transform: capitalize;
+}
+.box-1 h3, .box-2 h3, .box-3 h3, .box-4 h3, .box-5 h3, .box-6 h3 {
+    font-size: 13px;
+    text-transform: capitalize;
+}
+.ad img{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+
+</style>
+<body>
+    <!-- header -->
+    <div class="header">
+      <div class="logo">
+        <img src="/borderproperties/task-1/images/logo.svg" alt="">
+      </div>
+
+      <div class="search-bar"></div>
+      <div class="login"></div>
+      <div class="cart"></div>
+      <div class="become a seller"></div>
+      <div class="menu"></div>
+    </div>
+
+<!-- nav-bar -->
+
+<div class="nav-bar">
+
+</div>
+ <!-- offer-zone -->
+  <div class="offer-zone">
+
+  </div>
+
+<!-- top deals -->
+
+    <div class="flipkart">
+    <div class="container">
+        
+        <div class="box-title">
+            <h1>top deals</h1>
+        </div>
+        <div class="box">
+            <div class="box-1">
+                <img src="/borderproperties/task-1/images/image-1.webp" alt="">
+                <h2>projector</h2>
+                <h3>from ₹6990</h3>
+            </div>
+            <div class="box-2">
+                <img src="/borderproperties/task-1/images/image-2.webp" alt="">
+                <h2>speakers</h2>
+                <h3>from ₹499*</h3>
+            </div>
+            <div class="box-3">
+                <img src="/borderproperties/task-1/images/image-3.webp" alt="">
+                <h2>monitor</h2>
+                <h3>from ₹6599</h3>
+            </div>
+            <div class="box-4">
+                <img src="/borderproperties/task-1/images/image-4.webp" alt="">
+                <h2>monitor</h2>
+                <h3>from ₹8279</h3>
+            </div>
+            <div class="box-5">
+                <img src="/borderproperties/task-1/images/image-5.webp" alt="">
+                <h2>mirrorless camera</h2>
+                <h3>shop now!</h3>
+            </div>
+            <div class="box-6">
+                <img src="/borderproperties/task-1/images/image-6.webp" alt="">
+                <h2>smart watches</h2>
+                <h3>from ₹1399</h3>
+            </div>
+        </div>
+    </div>
+    <div class="ad">
+        <img src="/borderproperties/task-1/images/image-7.webp" alt="">
+    </div>
+    </div>
+</body>
+</html>

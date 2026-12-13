@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/b3064c7244.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    .engin{
+        display: flex;
+        gap: 30px;
+        width: 100%;
+    }
+    body{
+        /* background-image: linear-gradient(yellow,white);
+        background-repeat: no-repeat; */
+        /* background-image: radial-gradient(yellow, white ,green); */
+        /* background-image: conic-gradient(yellow,green,white,blue,pink); */
+        background-image: url("/thunderstorm-countryside.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+
+    }
+    .container-1{
+        width: 200px;
+        height: 400px;
+        border: 5px solid black;
+    }
+       .container-2{
+        width: 200px;
+        height: 400px;
+        border: 5px dashed black;
+    }
+         .container-3{
+        width: 200px;
+        height: 400px;
+        border: 5px dotted black;
+    }
+         .container-4{
+        width: 200px;
+        height: 400px;
+        border: 5px double black;
+    }
+    .icon-container{
+        display: flex;
+        margin: 40px;
+        width: 300px;
+        height: 50px;
+     
+        justify-content: space-around;
+        align-items: center;
+    }
+    .icon-container i{
+        font-size: 25px;
+        color: white;
+    }
+    .box-container{
+        width: 80%;
+        margin: auto;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 200px;
+      
+        
+    }
+    .box-container .box{
+        width: 15%;
+        height: 100%;
+       background-image: url("/images/fire-accident-residential-building_1293869-808.jpg");
+       background-position: center;
+       background-size: cover;
+       /* background-attachment: fixed; */
+        transition: ease-out 0.2s;
+    }
+    .box:hover{
+        background-image: url("/thunderstorm-countryside.jpg");
+       background-position: center;
+       background-size: cover;
+        border-radius: 20px;
+        transition: ease-in 0.2s;
+    }
+    .box:active{
+        background-color: yellow;
+    }
+</style>
+<body>
+    <div class="engin">
+ <div class="container-1"></div>
+  <div class="container-2"></div>
+   <div class="container-3"></div>
+     <div class="container-4"></div>
+    </div>
+   
+    <div class="icon-container">
+<a href="/images/fire-accident-residential-building_1293869-808.jpg"><i class="fa-solid fa-user"></i></a>
+<i class="fa-solid fa-envelope"></i>
+<i class="fa-brands fa-github"></i>
+<i class="fa-brands fa-square-instagram"></i>
+    </div>
+
+
+    <div class="box-container">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+   
+</body>
+</html>

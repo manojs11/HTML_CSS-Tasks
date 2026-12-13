@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box-1 {
+        margin: 10px;
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        position: relative;
+        left: 310px;
+        z-index: 3;
+    }
+
+    .box-2 {
+        margin: 10px;
+        width: 100px;
+        height: 100px;
+        background-color: rgb(33, 183, 20);
+        position: relative;
+        left: 235px;
+        bottom: 40px;
+        z-index: 1;
+    }
+
+    .box-3 {
+        margin: 10px;
+        width: 100px;
+        height: 100px;
+        background-color: rgb(255, 102, 0);
+        position: relative;
+        left: 380px;
+        bottom: 150px;
+        z-index: 1;
+    }
+
+    .box-4 {
+        margin: 10px;
+        width: 100px;
+        height: 100px;
+        background-color: rgb(255, 255, 0);
+        position: relative;
+        left: 310px;
+        bottom: 190px;
+        z-index: 3;
+    }
+
+    /* this is for the circle */
+    .circle-1 {
+        margin: 10px;
+        width: 100px;
+        height: 100px;
+        background-color: rgb(13, 255, 0);
+        border-radius: 50px;
+        position: relative;
+        left: 800px;
+        bottom: 360px;
+        z-index: 4;
+
+    }
+
+    .circle-2 {
+        margin: 10px;
+        width: 100px;
+        height: 100px;
+        background-color: rgb(255, 153, 0);
+        border-radius: 50px;
+        position: relative;
+        left: 747px;
+        bottom: 420px;
+        z-index: 3;
+    }
+
+    .circle-3 {
+        margin: 10px;
+        width: 100px;
+        height: 100px;
+        background-color: rgb(0, 217, 255);
+        border-radius: 50px;
+        position: relative;
+        left: 850px;
+        bottom: 525px;
+        z-index: 3;
+    }
+
+    .circle-4 {
+        margin: 10px;
+        width: 100px;
+        height: 100px;
+        background-color: rgb(255, 255, 0);
+        border-radius: 50px;
+        position: relative;
+        left: 800px;
+        bottom: 585px;
+        z-index: 4;
+    }
+
+    .circle-1 {
+        transition: transform 1s ease;
+    }
+
+    .circle-1:hover {
+        transform: rotate(360deg);
+        background-image: linear-gradient(rgb(228, 228, 243),
+                rgba(111, 16, 244, 0.925));
+    }
+    .circle-2 {
+        transition: transform 1s ease;
+    }
+
+    .circle-2:hover {
+        transform: rotate(360deg);
+        background-image: linear-gradient(rgb(228, 228, 243),
+                rgba(111, 16, 244, 0.925));
+    }
+    .circle-3 {
+        transition: transform 1s ease;
+    }
+
+    .circle-3:hover {
+        transform: rotate(360deg);
+        background-image: linear-gradient(rgb(228, 228, 243),
+                rgba(111, 16, 244, 0.925));
+    }
+    .circle-4{
+        transition: transform 1s ease;
+    }
+
+    .circle-4:hover {
+        transform: rotate(360deg);
+        background-image: linear-gradient(rgb(228, 228, 243),
+                rgba(111, 16, 244, 0.925));
+    }
+</style>
+
+<body>
+    <div class="box-1"></div>
+    <div class="box-2"></div>
+    <div class="box-3"></div>
+    <div class="box-4"></div>
+
+    <div class="circle-1"></div>
+    <div class="circle-2"></div>
+    <div class="circle-3"></div>
+    <div class="circle-4"></div>
+</body>
+
+</html>
